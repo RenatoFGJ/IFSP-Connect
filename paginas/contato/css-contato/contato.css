@@ -1,0 +1,371 @@
+/* Organização geral da página */
+
+.contact-container {
+    width: 100%;
+    max-width: none;
+
+    margin: 0;
+    padding: 40px 8%;
+
+    background: linear-gradient(
+        135deg,
+        #f4f8f1,
+        #e4efdd
+    );
+}
+
+
+/* ------------------------------------------------------
+   CARTÃO PRINCIPAL
+   ------------------------------------------------------ */
+
+/* Organiza o formulário e as informações lado a lado */
+
+.cartao-formulario {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    align-items: stretch;
+
+    width: 100%;
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    background: var(--branco);
+
+    border: 1px solid #d4e1ce;
+    border-left: 6px solid var(--verde-500);
+    border-radius: 20px;
+
+    box-shadow: 0 8px 30px rgba(21, 46, 7, 0.12);
+
+    overflow: hidden;
+}
+
+
+/* ------------------------------------------------------
+   SEÇÃO DO FORMULÁRIO
+   ------------------------------------------------------ */
+
+.contact-section {
+    min-width: 0;
+
+    margin: 0;
+    padding: 35px;
+}
+
+
+/* Título principal */
+
+.contact-title {
+    font-size: 1.8rem;
+    color: var(--verde-900);
+
+    margin: 0 0 15px;
+}
+
+
+/* Descrição do formulário */
+
+.contact-description {
+    font-size: 0.95rem;
+    color: var(--cinza-escuro);
+
+    margin: 0 0 25px;
+    padding: 0;
+
+    text-indent: 0;
+}
+
+
+/* ------------------------------------------------------
+   FORMULÁRIO
+   ------------------------------------------------------ */
+
+/* Organização vertical dos campos */
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    width: 100%;
+    margin: 0;
+}
+
+
+/* Agrupamento dos campos e seus títulos */
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    width: 100%;
+    margin: 0;
+}
+
+
+/* Títulos dos campos */
+
+.form-label {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--verde-900);
+
+    margin: 0;
+}
+
+
+/* ------------------------------------------------------
+   CAMPOS DE PREENCHIMENTO
+   ------------------------------------------------------ */
+
+.form-input,
+.form-select,
+.form-textarea {
+    width: 100%;
+
+    margin: 0;
+    padding: 12px 15px;
+
+    background: var(--branco);
+    color: var(--verde-900);
+
+    border: 1px solid #b8cbb0;
+    border-radius: 8px;
+
+    font-size: 0.95rem;
+    text-align: left;
+
+    transition:
+        border-color 0.3s ease,
+        box-shadow 0.3s ease,
+        background-color 0.3s ease;
+}
+
+
+/* Efeito ao passar o mouse sobre os campos */
+
+.form-input:hover,
+.form-select:hover,
+.form-textarea:hover {
+    border-color: var(--verde-500);
+}
+
+
+/* Efeito ao selecionar um campo */
+
+.form-input:focus,
+.form-select:focus,
+.form-textarea:focus {
+    outline: none;
+
+    background: #f4f8f1;
+    border-color: var(--verde-500);
+
+    box-shadow: 0 0 0 3px rgba(72, 126, 41, 0.15);
+}
+
+
+/* Permite redimensionar a mensagem apenas verticalmente */
+
+.form-textarea {
+    resize: vertical;
+    min-height: 130px;
+}
+
+
+/* ------------------------------------------------------
+   BOTÃO DE ENVIO
+   ------------------------------------------------------ */
+
+.form-button {
+    width: 100%;
+
+    margin: 8px 0 0;
+    padding: 12px 25px;
+
+    background: var(--degrade-verde);
+    color: var(--branco);
+
+    border: 2px solid var(--verde-500);
+    border-radius: 999px;
+
+    font-size: 1rem;
+    font-weight: 700;
+    text-align: center;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+
+/* Efeito ao passar o mouse */
+
+.form-button:hover {
+    background: var(--branco);
+    color: var(--verde-900);
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 4px 12px rgba(21, 46, 7, 0.15);
+}
+
+
+/* Efeito ao pressionar o botão */
+
+.form-button:active {
+    transform: scale(0.98);
+}
+
+
+/* ------------------------------------------------------
+   INFORMAÇÕES DE ATENDIMENTO
+   ------------------------------------------------------ */
+
+.info-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 20px;
+
+    min-width: 0;
+
+    margin: 0;
+    padding: 35px;
+
+    background: #f4f8f1;
+
+    border-left: 1px solid #d4e1ce;
+}
+
+
+/* Título das informações */
+
+.info-title {
+    font-size: 1.3rem;
+    color: var(--verde-900);
+
+    margin: 0;
+    padding-bottom: 15px;
+
+    border-bottom: 2px solid #d4e1ce;
+}
+
+
+/* Organização das informações de contato */
+
+.info-address {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    width: 100%;
+    margin: 0;
+
+    font-style: normal;
+}
+
+
+/* Informações individuais */
+
+.info-item {
+    width: 100%;
+
+    margin: 0;
+    padding: 0 0 15px;
+
+    font-size: 0.9rem;
+    text-align: left;
+    text-indent: 0;
+
+    overflow-wrap: anywhere;
+
+    border-bottom: 1px solid #d4e1ce;
+}
+
+
+/* Destaque dos títulos das informações */
+
+.info-item strong {
+    display: block;
+
+    color: var(--verde-900);
+
+    margin-bottom: 5px;
+}
+
+
+/* ------------------------------------------------------
+   LINKS DE CONTATO
+   ------------------------------------------------------ */
+
+.info-link {
+    color: var(--verde-500);
+
+    font-size: inherit;
+    font-weight: 700;
+
+    text-decoration: none;
+
+    transition: color 0.3s ease;
+}
+
+
+.info-link:hover {
+    color: var(--verde-900);
+    text-decoration: underline;
+}
+
+
+/* ------------------------------------------------------
+   HORÁRIO DE ATENDIMENTO
+   ------------------------------------------------------ */
+
+.info-subtitle {
+    font-size: 1.05rem;
+    color: var(--verde-900);
+
+    margin: 5px 0 0;
+}
+
+
+.info-hours {
+    font-size: 0.9rem;
+    color: var(--cinza-escuro);
+
+    margin: 0;
+    padding: 0;
+
+    text-indent: 0;
+    text-align: left;
+}
+
+
+/* ------------------------------------------------------
+   RESPONSIVIDADE
+   ------------------------------------------------------ */
+
+@media (max-width: 800px) {
+
+    .contact-container {
+        padding: 20px 15px;
+    }
+
+    .cartao-formulario {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-section,
+    .info-section {
+        padding: 25px;
+    }
+
+    .info-section {
+        border-left: none;
+        border-top: 1px solid #d4e1ce;
+    }
+
+}

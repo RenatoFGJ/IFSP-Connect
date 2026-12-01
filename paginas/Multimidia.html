@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@200..700&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Oswald:wght@200..700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="../css/estilo.css">
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/x-icon" href="../icones/favicon-T.png">
+    <script src="../js/interatividade.js" defer></script>
+    <title>Conteúdo Multimídia</title>
+</head>
+
+<body>
+
+    <div id="barra-progresso"></div>
+
+    <header id="inicio">
+
+        <h1 id="principal"><img src="../imagens/logo-ifsp-connect.png" width="220" height="100" align="left"
+                class="logo">
+            IFSP Connect</h1>
+
+        <nav>
+            <button onclick="window.location.href='../index.html'">INÍCIO</button>
+
+            <button onclick="window.location.href='../paginas\\cadastro.html'">USUÁRIO</button>
+            </button>
+
+            <button onclick="window.location.href='../paginas\\cursos.html'">
+                CURSOS
+            </button>
+
+            <button onclick="window.location.href='../paginas\\eventos.html'">
+                EVENTOS
+            </button>
+
+            <button onclick="window.location.href='../paginas\\multimidia.html'">
+                MULTIMÍDIA
+            </button>
+
+            <button onclick="window.location.href='../paginas\\professores.html'">
+                PROFESSORES
+            </button>
+
+            <button onclick="window.location.href='../paginas\\projeto\\projeto.html'">
+                PROJETO INTEGRADOR
+            </button>
+
+            <button onclick="window.location.href='contato\\contato.html'">
+                CONTATO
+            </button>
+        </nav>
+    </header>
+
+    <div class="controle-fonte">
+
+        <span>Tamanho do texto:</span>
+
+        <button onclick="diminuirFonte()">A-</button>
+
+        <button onclick="restaurarFonte()">A</button>
+
+        <button onclick="aumentarFonte()">A+</button>
+
+    </div>
+
+    <main class="pagina-multimidia">
+
+        <!-- ==========================================
+         APRESENTAÇÃO DO CAMPUS
+         ========================================== -->
+
+        <article class="multimidia-card">
+
+            <h2>Apresentação IFSP Campus Guarulhos</h2>
+
+            <p>
+                Apresentação dos ambientes internos e externos do Campus Guarulhos do Instituto Federal de São Paulo,
+                feita
+                pelos estudantes do curso de Bacharelado em Engenharia da Computação.
+            </p>
+
+            <p>
+                Para ter acesso a mais vídeos, acesse o
+                <a href="https://www.youtube.com/@EventosIFSPCampusGuarulhos" target="_blank" rel="noopener noreferrer">
+                    <u>Canal do IFSP Guarulhos</u>
+                </a>
+            </p>
+
+            <!-- Vídeo de apresentação -->
+
+            <div class="multimidia-video">
+
+                <video controls preload="metadata">
+
+                    <source src="../video/VDIFSPGRU.mp4" type="video/mp4">
+
+                    Seu navegador não suporta o elemento de vídeo.
+
+                </video>
+
+            </div>
+
+        </article>
+
+
+        <!-- ==========================================
+         PODCAST DA INSTITUIÇÃO
+         ========================================== -->
+
+        <article class="multimidia-card">
+
+            <h2>Podcast da instituição</h2>
+
+            <!-- Imagem e informações lado a lado -->
+
+            <div class="podcast-container">
+
+                <img src="../imagens/POD.png" alt="Podcast IFSP" class="podcast-imagem">
+
+                <div class="podcast-informacoes">
+
+                    <!-- Reprodutor de áudio -->
+
+                    <audio controls preload="metadata">
+
+                        <source src="../audio/INSPIRAIFSP.mp3" type="audio/mpeg">
+
+                        Seu navegador não suporta o elemento de áudio.
+
+                    </audio>
+
+
+                    <!-- Créditos do podcast -->
+
+                    <div class="creditospod">
+
+                        <h4>Créditos</h4>
+
+                        <ul>
+
+                            <li>
+                                Roteiro, produção, apresentação e edição: Danielle Yura
+                            </li>
+
+                            <li>
+                                Edição final e sonorização: Adriano Bonatti
+                            </li>
+
+                            <li>
+                                Identidade visual: Alan Feijó
+                            </li>
+
+                            <li>
+                                Produção: Diretoria de Comunicação do Instituto Federal de São Paulo
+                            </li>
+
+                            <li>
+                                música: Motion Array
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Descrição original do episódio -->
+
+            <div class="podcast-descricao">
+
+                <h3>Descrição do episódio</h3>
+
+                <p>
+                    Bora construir a representação estudantil?<br>
+
+                    Grêmios, centros acadêmicos, diretórios e atléticas podem ganhar novas possibilidades de atuação no
+                    IFSP. E sem abrir mão da autonomia das entidades!<br>
+
+                    No novo episódio do Inspira IFSP, você vai entender a proposta de regulamentação, conhecer os
+                    direitos
+                    previstos para as entidades reconhecidas e descobrir como participar da consulta e deixar sua
+                    contribuição até o dia 08 de setembro!
+                </p>
+
+                <p>
+                    Para ter acesso a mais episódios, acesse o
+                    <a href="https://open.spotify.com/show/6tR2147NIunQ8WrYKGiWnO?si=a1e9198f319f4473" target="_blank"
+                        rel="noopener noreferrer">
+                        <u>Spotify</u>
+                    </a>
+                </p>
+
+            </div>
+
+        </article>
+
+    </main>
+
+    <footer class="rodape">
+
+        <div class="rodape-conteudo">
+
+            <div class="rodape-coluna-explicacao">
+                <h5>▸ IFSP Connect</h5>
+
+                <img src="../imagens/logo-ifsp-connect.png" alt="Logo IFSP Connect" width="150">
+
+                <p>
+                    Portal acadêmico do Instituto Federal
+                    de Educação, Ciência e Tecnologia de
+                    São Paulo – Campus Guarulhos.
+                </p>
+            </div>
+
+            <div class="rodape-coluna">
+                <h5>▸ Navegação</h5>
+
+                <div class="rodape-links">
+                    <a href="../index.html">⌂ Início</a><br>
+                    <a href="cadastro.html">♙ Usuário</a><br>
+                    <a href="cursos.html">▤ Cursos</a><br>
+                    <a href="eventos.html">▣ Eventos</a><br>
+                    <a href="multimidia.html">▸ Multimídia</a><br>
+                    <a href="professores.html">♟ Professores</a><br>
+                    <a href="projeto/projeto.html">⚙ Projeto Integrador</a><br>
+                    <a href="/paginas/contato/contato.html">✉ Contato</a>
+                </div>
+            </div>
+
+            <div class="rodape-coluna">
+                <h5>▸ Localização</h5>
+
+                Av. Salgado Filho, 3501<br>
+                Guarulhos – SP<br>
+                CEP: 07115-000
+            </div>
+
+            <div class="rodape-coluna">
+                <h5>▸ Redes sociais</h5>
+
+                <div class="rodape-links">
+                    <a href="https://www.instagram.com/ifspgru/" target="_blank" rel="noopener noreferrer">
+                        ◎ Instagram
+                    </a><br>
+
+                    <a href="https://www.facebook.com/ifspguarulhos" target="_blank" rel="noopener noreferrer">
+                        ◎ Facebook
+                    </a><br>
+
+                    <a href="https://www.youtube.com/channel/UCj8XSt0SxLObeBBUaPTxjwQ" target="_blank"
+                        rel="noopener noreferrer">
+                        ◎ YouTube
+                    </a><br>
+
+                    <a href="http://telegram.me/ifspguarulhos_bot" target="_blank" rel="noopener noreferrer">
+                        ◎ Telegram
+                    </a>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div class="rodape-final">
+
+            <p class="rodape-p">
+                Desenvolvido como projeto acadêmico
+                de Engenharia de Computação.
+            </p>
+
+            <p class="rodape-p">
+                © 2026 IFSP Connect. Todos os direitos reservados.
+            </p>
+
+            <button onclick="window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        })" class="botãoinício">
+                ↑
+            </button>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

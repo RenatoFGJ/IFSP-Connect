@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@200..700&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Oswald:wght@200..700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="../css/estilo.css">
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/x-icon" href="../icones/favicon-T.png">
+    <script src="../js/interatividade.js" defer></script>
+    <title>Cursos</title>
+</head>
+
+<body>
+
+    <div id="barra-progresso"></div>
+
+    <header id="inicio">
+
+        <h1 id="principal"><img src="../imagens/logo-ifsp-connect.png" width="220" height="100" align="left"
+                class="logo">
+            IFSP Connect</h1>
+
+        <nav>
+            <button onclick="window.location.href='../index.html'">INÍCIO</button>
+
+            <button onclick="window.location.href='../paginas\\cadastro.html'">USUÁRIO</button>
+            </button>
+
+            <button onclick="window.location.href='../paginas\\cursos.html'">
+                CURSOS
+            </button>
+
+            <button onclick="window.location.href='../paginas\\eventos.html'">
+                EVENTOS
+            </button>
+
+            <button onclick="window.location.href='../paginas\\multimidia.html'">
+                MULTIMÍDIA
+            </button>
+
+            <button onclick="window.location.href='../paginas\\professores.html'">
+                PROFESSORES
+            </button>
+
+            <button onclick="window.location.href='../paginas\\projeto\\projeto.html'">
+                PROJETO INTEGRADOR
+            </button>
+
+            <button onclick="window.location.href='contato\\contato.html'">
+                CONTATO
+            </button>
+        </nav>
+    </header>
+
+    <div class="controle-fonte">
+
+        <span>Tamanho do texto:</span>
+
+        <button onclick="diminuirFonte()">A-</button>
+
+        <button onclick="restaurarFonte()">A</button>
+
+        <button onclick="aumentarFonte()">A+</button>
+
+    </div>
+
+    <main>
+        <div class="cursos">
+            <h2>Cursos oferecidos pelo IFSP Campus Guarulhos</h2>
+            <p>
+                O IFSP Campus Guarulhos oferece cursos técnicos, de graduação e de pós-graduação, proporcionando
+                formação
+                profissional e acadêmica em diferentes áreas do conhecimento.
+            </p>
+            <p>
+                Cursos Técnicos: voltados à formação profissional, podem ser realizados junto ao ensino médio ou após
+                sua
+                conclusão, conforme a modalidade.
+            </p>
+            <p>
+                Técnico Integrado ao Ensino Médio: permite cursar o ensino médio e a formação técnica profissional
+                simultaneamente.
+            </p>
+            <p>
+                Cursos Superiores: dividem-se em licenciatura, que forma professores; tecnologia, direcionada à formação
+                profissional especializada; e bacharelado, voltado à atuação profissional, científica e tecnológica.
+            </p>
+            <p>
+                Pós-graduação: destinada ao aprofundamento dos conhecimentos e ao aprimoramento acadêmico e
+                profissional,
+                dando
+                continuidade à formação dos estudantes.
+            </p>
+        </div><br>
+
+        <table id="t1">
+            <tr>
+                <th colspan="4"><b>CURSOS</b></th>
+            </tr>
+            <tr>
+                <th>Nome do curso</th>
+                <th>Modalidade</th>
+                <th>Carga horária</th>
+                <th>Turno</th>
+            </tr>
+            <tr>
+                <td>Técnico em Automação Industrial</td>
+                <td>Presencial</td>
+                <td>1240h</td>
+                <td>Noturno</td>
+            </tr>
+            <tr>
+                <td>Técnico em Desenvolvimento de Sistemas</td>
+                <td>Curso EaD, com 80% da carga horária a distância e 20% da carga presencial obrigatória</td>
+                <td>1.200 horas </td>
+                <td>Vespertino</td>
+            </tr>
+            <tr>
+                <td>Técnico em Sistemas de Energia Renovável</td>
+                <td>Presencial</td>
+                <td>1.200 horas </td>
+                <td>Vespertino</td>
+            </tr>
+            <tr>
+                <td>Técnico em Mecatrônica Integrado ao Ensino Médio</td>
+                <td>Presencial </td>
+                <td>3440 horas </td>
+                <td>Vespertino</td>
+            </tr>
+            <tr>
+                <td>Técnico em Informática Integrado ao Ensino Médio</td>
+                <td>Presencial </td>
+                <td>3440 horas </td>
+                <td>Vespertino</td>
+            </tr>
+            <tr>
+                <td>Licenciatura em Matemática</td>
+                <td>Presencial</td>
+                <td>3.360 horas</td>
+                <td>Matutino/Noturno</td>
+            </tr>
+            <tr>
+                <td> Tecnologia em Análise e Desenvolvimento de Sistemas</td>
+                <td>Presencial com carga horária a distância</td>
+                <td>2.040 h</td>
+                <td>Noturno</td>
+            </tr>
+            <tr>
+                <td> Tecnologia em Automação Industrial</td>
+                <td>Presencial com carga horária a distância</td>
+                <td>2.040 h</td>
+                <td>Noturno</td>
+            </tr>
+            <tr>
+                <td> Bacharelado em Engenharia de Computação</td>
+                <td>Presencial</td>
+                <td>3.320 horas</td>
+                <td>Integral</td>
+            </tr>
+            <tr>
+                <td>Bacharelado em Engenharia de Controle e Automação</td>
+                <td>Presencial</td>
+                <td>3.380 horas</td>
+                <td>Integral</td>
+            </tr>
+            <tr>
+                <td>Computação Aplicada </td>
+                <td>Educação à Distância</td>
+                <td>140 horas</td>
+                <td>Noturno</td>
+            </tr>
+            <tr>
+                <td>Tecnologias Aplicadas à Educação</td>
+                <td>Educação à Distância</td>
+                <td>300 horas</td>
+                <td>Noturno</td>
+            </tr>
+        </table>
+        <div class="cards-cursos">
+
+            <div class="card">
+                <h4>Cursos Técnicos</h4>
+                <p>
+                    O curso técnico de nível médio concomitante ou subsequente é oferecido a quem já concluiu o ensino
+                    fundamental e tenha concluído ou esteja cursando no mínimo o segundo ano do ensino médio.
+                </p>
+            </div>
+
+            <div class="card">
+                <h4>Técnico Integrado ao Ensino Médio</h4>
+                <p>
+                    O curso técnico integrado ao ensino médio é oferecido a quem já concluiu o ensino fundamental. O
+                    curso garante tanto a
+                    formação do ensino médio quanto a técnica profissional.
+                </p>
+            </div>
+
+            <div class="card">
+                <h4>Cursos Superiores</h4>
+                <h5>Licenciatura</h5>
+                <p>O curso destina-se a preparar professores para atuarem na educação básica.</p>
+
+                <h5>Tecnologia</h5>
+                <p>
+                    Promove a formação de profissionais especialistas em nível superior, que recebem formação
+                    direcionada a atender os
+                    segmentos atuais e emergentes em atividades industriais e prestação de serviços, tendo em vista a
+                    constante evolução
+                    tecnológica.
+                </p>
+
+                <h5>Bacharelado</h5>
+                <p>
+                    Promove a formação de bacharéis na área de ciências experimentais e tecnológicas para trabalhar
+                    tanto no setor
+                    produtivo, quanto no setor de pesquisa e desenvolvimento.
+                </p>
+            </div>
+
+            <div class="card">
+                <h4>Pós-graduação</h4>
+                <p>
+                    Os cursos de pós-graduação estão voltados para as expectativas de aprimoramento acadêmico e
+                    profissional, com caráter de
+                    educação continuada. Geralmente, os cursos de pós-graduação lato sensu têm um formato semelhante ao
+                    dos cursos
+                    tradicionais, com aulas, seminários e conferências, ao lado de trabalhos de pesquisa sobre os temas
+                    pertinentes ao
+                    curso. Os cursos de pós-graduação têm duração mínima de 360 horas.
+                </p>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="rodape">
+
+        <div class="rodape-conteudo">
+
+            <div class="rodape-coluna-explicacao">
+                <h5>▸ IFSP Connect</h5>
+
+                <img src="D:\Renato_Franco_Gonçalves_Junior\IFSP-Connect\imagens\logo-ifsp-connect.png"
+                    alt="Logo IFSP Connect" width="150">
+
+                <p>
+                    Portal acadêmico do Instituto Federal
+                    de Educação, Ciência e Tecnologia de
+                    São Paulo – Campus Guarulhos.
+                </p>
+            </div>
+
+            <div class="rodape-coluna">
+                <h5>▸ Navegação</h5>
+
+                <div class="rodape-links">
+                    <a href="../index.html">⌂ Início</a><br>
+                    <a href="cadastro.html">♙ Usuário</a><br>
+                    <a href="cursos.html">▤ Cursos</a><br>
+                    <a href="eventos.html">▣ Eventos</a><br>
+                    <a href="multimidia.html">▸ Multimídia</a><br>
+                    <a href="professores.html">♟ Professores</a><br>
+                    <a href="projeto/projeto.html">⚙ Projeto Integrador</a><br>
+                    <a href="/paginas/contato/contato.html">✉ Contato</a>
+                </div>
+            </div>
+
+            <div class="rodape-coluna">
+                <h5>▸ Localização</h5>
+
+                Av. Salgado Filho, 3501<br>
+                Guarulhos – SP<br>
+                CEP: 07115-000
+            </div>
+
+            <div class="rodape-coluna">
+                <h5>▸ Redes sociais</h5>
+
+                <div class="rodape-links">
+                    <a href="https://www.instagram.com/ifspgru/" target="_blank" rel="noopener noreferrer">
+                        ◎ Instagram
+                    </a><br>
+
+                    <a href="https://www.facebook.com/ifspguarulhos" target="_blank" rel="noopener noreferrer">
+                        ◎ Facebook
+                    </a><br>
+
+                    <a href="https://www.youtube.com/channel/UCj8XSt0SxLObeBBUaPTxjwQ" target="_blank"
+                        rel="noopener noreferrer">
+                        ◎ YouTube
+                    </a><br>
+
+                    <a href="http://telegram.me/ifspguarulhos_bot" target="_blank" rel="noopener noreferrer">
+                        ◎ Telegram
+                    </a>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div class="rodape-final">
+
+            <p class="rodape-p">
+                Desenvolvido como projeto acadêmico
+                de Engenharia de Computação.
+            </p>
+
+            <p class="rodape-p">
+                © 2026 IFSP Connect. Todos os direitos reservados.
+            </p>
+
+            <button onclick="window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        })" class="botãoinício">
+                ↑
+            </button>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

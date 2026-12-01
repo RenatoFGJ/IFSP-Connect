@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@200..700&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Oswald:wght@200..700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="../../css/estilo.css">
+    <link rel="stylesheet" type="text/css" href="../contato/css-contato/contato.css">
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/x-icon" href="../../icones/favicon-T.png">
+    <script src="../../js/interatividade.js" defer></script>
+    <title>Contato</title>
+</head>
+
+<body>
+
+    <div id="barra-progresso"></div>
+
+    <header id="inicio">
+
+        <h1 id="principal"><img src="../../imagens/logo-ifsp-connect.png" width="220" height="100" align="left"
+                class="logo">
+            IFSP Connect</h1>
+
+        <nav>
+            <button onclick="window.location.href='../../index.html'">INÍCIO</button>
+
+            <button onclick="window.location.href='../../paginas/cadastro.html'">USUÁRIO</button>
+            </button>
+
+            <button onclick="window.location.href='../../paginas/cursos.html'">
+                CURSOS
+            </button>
+
+            <button onclick="window.location.href='../../paginas/eventos.html'">
+                EVENTOS
+            </button>
+
+            <button onclick="window.location.href='../../paginas/multimidia.html'">
+                MULTIMÍDIA
+            </button>
+
+            <button onclick="window.location.href='../../paginas/professores.html'">
+                PROFESSORES
+            </button>
+
+            <button onclick="window.location.href='../../paginas/projeto/projeto.html'">
+                PROJETO INTEGRADOR
+            </button>
+
+            <button onclick="window.location.href='../contato/contato.html'">
+                CONTATO
+            </button>
+        </nav>
+    </header>
+
+    <div class="controle-fonte">
+
+        <span>Tamanho do texto:</span>
+
+        <button onclick="diminuirFonte()">A-</button>
+
+        <button onclick="restaurarFonte()">A</button>
+
+        <button onclick="aumentarFonte()">A+</button>
+
+    </div>
+
+    <main class="contact-container">
+        <!-- Seção Principal: Formulário -->
+        <div class="cartao-formulario">
+            <section class="contact-section">
+                <h2 class="contact-title">Fale Conosco</h2>
+                <p class="contact-description">Preencha o formulário abaixo ou utilize um de nossos canais de
+                    atendimento.
+                </p>
+                <form class="contact-form" action="/enviar-contato" method="POST">
+                    <div class="form-group">
+                        <label class="form-label" for="nome">Nome Completo:</label>
+                        <input class="form-input" type="text" id="nome" name="nome" required
+                            placeholder="Digite seu nome">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="email">E-mail:</label>
+                        <input class="form-input" type="email" id="email" name="email" required
+                            placeholder="seuemail@exemplo.com">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="telefone">Telefone / WhatsApp:</label>
+                        <input class="form-input" type="tel" id="telefone" name="telefone"
+                            placeholder="(11) 99999-9999">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="assunto">Assunto:</label>
+                        <select class="form-select" id="assunto" name="assunto" required>
+                            <option value="" disabled selected>Selecione o assunto</option>
+                            <option value="duvidas">Dúvidas acadêmicas</option>
+                            <option value="secretaria">Secretaria / Matrículas</option>
+                            <option value="coordencao">Coordenação de Curso</option>
+                            <option value="outros">Outros assuntos</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="mensagem">Mensagem:</label>
+                        <textarea class="form-textarea" id="mensagem" name="mensagem" rows="5" required
+                            placeholder="Escreva sua mensagem aqui..."></textarea>
+                    </div>
+                    <button class="form-button" type="submit">Enviar Mensagem</button>
+                </form>
+            </section>
+            <!-- Seção Secundária: Informações de Atendimento -->
+            <section class="info-section">
+                <h3 class="info-title">Outras Formas de Contato</h3>
+                <address class="info-address">
+                    <p class="info-item"><strong>Endereço:</strong> Av. XXXXXX, 0000 - Bairro, Cidade - SP, CEP
+                        00000-000
+                    </p>
+                    <p class="info-item"><strong>Telefone:</strong> <a class="info-link" href="tel:+551140001234">(11)
+                            99999-9999</a></p>
+                    <p class="info-item"><strong>E-mail:</strong> <a class="info-link"
+                            href="mailto:contato@instituição.edu.br">contato@instituição.edu.br</a></p>
+                </address>
+                <h4 class="info-subtitle">Horário de Atendimento</h4>
+                <p class="info-hours">De segunda a sexta-feira, das 08h às 21h.</p>
+            </section>
+        </div>
+    </main>
+    <footer class="rodape">
+
+        <div class="rodape-conteudo">
+
+            <div class="rodape-coluna-explicacao">
+                <h5>▸ IFSP Connect</h5>
+
+                <img src="D:\Renato_Franco_Gonçalves_Junior\IFSP-Connect\imagens\logo-ifsp-connect.png"
+                    alt="Logo IFSP Connect" width="150">
+
+                <p>
+                    Portal acadêmico do Instituto Federal
+                    de Educação, Ciência e Tecnologia de
+                    São Paulo – Campus Guarulhos.
+                </p>
+            </div>
+
+            <div class="rodape-coluna">
+                <h5>▸ Navegação</h5>
+
+                <div class="rodape-links">
+                    <a href="../../index.html">⌂ Início</a><br>
+                    <a href="cadastro.html">♙ Usuário</a><br>
+                    <a href="cursos.html">▤ Cursos</a><br>
+                    <a href="eventos.html">▣ Eventos</a><br>
+                    <a href="multimidia.html">▸ Multimídia</a><br>
+                    <a href="professores.html">♟ Professores</a><br>
+                    <a href="projeto/projeto.html">⚙ Projeto Integrador</a><br>
+                    <a href="contato.html">✉ Contato</a>
+                </div>
+            </div>
+
+            <div class="rodape-coluna">
+                <h5>▸ Localização</h5>
+
+                Av. Salgado Filho, 3501<br>
+                Guarulhos – SP<br>
+                CEP: 07115-000
+            </div>
+
+            <div class="rodape-coluna">
+                <h5>▸ Redes sociais</h5>
+
+                <div class="rodape-links">
+                    <a href="https://www.instagram.com/ifspgru/" target="_blank" rel="noopener noreferrer">
+                        ◎ Instagram
+                    </a><br>
+
+                    <a href="https://www.facebook.com/ifspguarulhos" target="_blank" rel="noopener noreferrer">
+                        ◎ Facebook
+                    </a><br>
+
+                    <a href="https://www.youtube.com/channel/UCj8XSt0SxLObeBBUaPTxjwQ" target="_blank"
+                        rel="noopener noreferrer">
+                        ◎ YouTube
+                    </a><br>
+
+                    <a href="http://telegram.me/ifspguarulhos_bot" target="_blank" rel="noopener noreferrer">
+                        ◎ Telegram
+                    </a>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div class="rodape-final">
+
+            <p class="rodape-p">
+                Desenvolvido como projeto acadêmico
+                de Engenharia de Computação.
+            </p>
+
+            <p class="rodape-p">
+                © 2026 IFSP Connect. Todos os direitos reservados.
+            </p>
+
+            <button onclick="window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        })" class="botãoinício">
+                ↑
+            </button>
+
+        </div>
+
+    </footer>
+</body>
+
+</html>

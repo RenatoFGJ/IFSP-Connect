@@ -1,0 +1,1177 @@
+/* ------------ VARIÁVEIS DE CORES ------------- */
+
+/* O root facilita a alteração das cores do site,
+   sem precisar modificar cada elemento separadamente. */
+
+:root {
+    --verde-900: #152e07;
+    --verde-800: #00330f;
+    --verde-700: #07420c;
+    --verde-600: #28561a;
+    --verde-500: #487e29;
+    --verde-400: #2b880c;
+
+    --branco: #ffffff;
+    --preto: #000000;
+    --cinza-claro: #f5f5f5;
+    --cinza-medio: #dddfe2;
+    --cinza-escuro: #333333;
+    --cinza-sombra: #808080;
+    --azul: #1151a6;
+
+    /* Cores utilizadas nos formulários e cards */
+    --fundo-claro: #f4f8f1;
+    --fundo-verde: #e4efdd;
+    --fundo-selecionado: #dcebd2;
+    --borda-clara: #d4e1ce;
+    --borda-campo: #b8cbb0;
+
+    /* Degradê do cabeçalho */
+    --degrade-verde: linear-gradient(
+        135deg,
+        var(--verde-600) 0%,
+        var(--verde-500) 50%,
+        var(--verde-400) 100%
+    );
+
+    /* Degradê dos botões */
+    --degrade-verde-botao: linear-gradient(
+        135deg,
+        var(--verde-500),
+        var(--verde-400)
+    );
+
+    /* Degradê do fundo das páginas */
+    --degrade-fundo: linear-gradient(
+        135deg,
+        var(--fundo-claro),
+        var(--fundo-verde)
+    );
+
+    --sombra-card: 0 8px 30px rgba(21, 46, 7, 0.12);
+}
+
+
+/* ---------------- FORMATAÇÃO GERAL ------------------ */
+
+* {
+    box-sizing: border-box;
+    font-family: "Lato", sans-serif;
+    font-style: normal;
+    font-size: 18px;
+    color: var(--preto);
+    text-align: justify;
+    line-height: 1.5;
+    margin: auto;
+}
+
+body {
+    background-color: var(--branco);
+}
+
+/* Faz a rolagem da página ser mais suave */
+html {
+    scroll-behavior: smooth;
+}
+
+
+/* ------------ TÍTULOS E PARÁGRAFOS ------------ */
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+    color: var(--verde-900);
+}
+
+h1 {
+    font-size: 40px;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+h2 {
+    font-size: 30px;
+    text-align: left;
+    margin: 0 0 15px;
+}
+
+h3,
+h4 {
+    font-size: 25px;
+    text-align: left;
+    margin: 15px 0;
+}
+
+h5 {
+    font-size: 26px;
+    text-align: left;
+}
+
+/* Coloca um símbolo antes dos títulos */
+h2::before,
+h3::before {
+    content: "◆ ";
+}
+
+p {
+    text-indent: 0.7cm;
+    padding: 0 30px 0.3cm;
+}
+
+p::first-letter {
+    font-size: 16px;
+}
+
+
+/* ---------------- CABEÇALHO ---------------- */
+
+header {
+    background: var(--degrade-verde);
+    border: 2px solid var(--preto);
+    border-radius: 5px;
+    box-shadow: 3px 3px 2px var(--cinza-sombra);
+    padding: 5px 0;
+    margin: 0 -5px;
+}
+
+#logo {
+    float: left;
+}
+
+.logo {
+    display: inline;
+}
+
+#principal {
+    font-size: 50px;
+}
+
+
+/* -------------- MENU DE NAVEGAÇÃO ------------- */
+
+/* O flex organiza os botões lado a lado e o flex-wrap
+   permite que eles passem para outra linha. */
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 18px 0 0;
+}
+
+.inicio {
+    position: relative;
+    left: 30px;
+    top: 20px;
+    display: flex;
+}
+
+nav button {
+    margin: 0;
+    border-radius: 999px;
+}
+
+
+/* ---------------- CONTEÚDO DAS PÁGINAS ---------------- */
+
+main,
+section {
+    background: var(--degrade-fundo);
+}
+
+main {
+    margin: 0;
+    padding: 40px 20px;
+}
+
+section {
+    margin: 15px 30px;
+    padding: 15px 90px 150px;
+}
+
+/* Caixa de destaque */
+.destaque {
+    border: 2px solid var(--preto);
+    border-radius: 20px;
+    padding: 15px 30px;
+    margin: 10px;
+}
+
+
+/* Formatação geral dos cards */
+
+.card {
+    width: calc(100% - 60px);
+    max-width: 1130px;
+    padding: 20px;
+    border: 2px solid var(--verde-400);
+    margin: 30px;
+    background: var(--cinza-claro);
+    border-radius: 10px;
+}
+
+/* Cards das páginas de cursos e eventos */
+.cards-cursos,
+.cards-eventos {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+
+/* -------------- TABELAS -------------- */
+
+table {
+    border-collapse: collapse;
+    width: 80%;
+    margin: 0 auto;
+    text-align: center;
+
+    border: 1px solid var(--preto);
+    border-left: 6px solid var(--verde-500);
+}
+
+th,
+td {
+    border: 1px solid var(--preto);
+    padding: 5px;
+    text-align: center;
+    font-size: 15px;
+}
+
+/* O degradê fica na linha inteira que possui th,
+   assim as cores não se repetem em cada célula. */
+
+table tr:has(> th) {
+    background: var(--degrade-verde);
+}
+
+table th {
+    background: transparent;
+    color: var(--branco);
+    font-weight: 700;
+}
+
+.tabelacadastro {
+    padding: 0.6px 15px;
+    margin: 0 auto 0 0;
+}
+
+
+/* ----------------- BOTÕES ----------------- */
+
+button {
+    background: var(--degrade-verde-botao);
+    border: 2px solid var(--preto);
+    font-size: 15px;
+    padding: 0.6px 15px;
+    border-radius: 100%;
+    cursor: pointer;
+}
+
+/* Botão para voltar ao início da página */
+.botãoinício {
+    display: block;
+    background: var(--verde-400);
+    border: 2px solid var(--verde-700);
+    font-size: 30px;
+
+    position: fixed;
+    bottom: 0;
+    right: 0;
+
+    border-radius: 999px;
+    margin: 0 3px -10px;
+    padding: 0 5px;
+}
+
+/* Efeito dos botões do menu e de voltar ao início */
+nav button:hover,
+.botãoinício:hover {
+    background: var(--cinza-escuro);
+    color: var(--branco);
+}
+
+nav button:hover a,
+.botãoinício:hover a {
+    color: var(--branco);
+}
+
+
+/* ----------- LINKS ----------- */
+
+a {
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--azul);
+}
+
+
+/* ------------ FORMULÁRIOS EM GERAL -------------- */
+
+input[type="password"] {
+    border: 2px solid var(--verde-400);
+    border-radius: 3px;
+    background-color: var(--cinza-claro);
+    color: var(--cinza-escuro);
+}
+
+input:focus {
+    border: 2px solid var(--azul);
+}
+
+
+/* ------------- IMAGENS ------------- */
+
+/* Imagens da página de eventos */
+.imghex,
+.imgmat {
+    margin: 10px 0 10px 30px;
+}
+
+.imagem-ao-lado-do-texto {
+    display: block;
+    margin: 0 30px 30px;
+}
+
+
+/* ---------------- RODAPÉ ------------------ */
+
+footer {
+    background: var(--degrade-verde);
+    border: 2px solid var(--preto);
+    border-radius: 10px;
+    color: var(--cinza-claro);
+    margin: 0 -5px;
+}
+
+/* Organiza as colunas do rodapé */
+.rodape-conteudo {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 5px 10px 0 50px;
+    color: var(--branco);
+}
+
+.rodape-coluna-explicacao,
+.rodape-coluna {
+    display: block;
+    margin: 0;
+}
+
+.rodape-coluna-explicacao {
+    width: 350px;
+    padding: 0 0 60px;
+    border-right: 1.5px solid #030303;
+    color: var(--branco);
+}
+
+.rodape-coluna {
+    width: 300px;
+    padding: 0 0 50px;
+}
+
+.rodape-p {
+    font-size: 14px;
+    text-align: center;
+    margin: 0;
+    padding: 5px 0;
+    color: var(--branco);
+}
+
+.rodape-links {
+    text-align: center;
+    margin: 0;
+    position: relative;
+    right: 55px;
+    color: var(--branco);
+}
+
+/* Parte inferior do rodapé */
+.rodape-final {
+    text-align: center;
+    padding: 10px 10px 0;
+    color: var(--branco);
+    background-color: var(--verde-800);
+}
+
+
+/* -------------------------------------------------------------------------
+   Formatação compartilhada entre os cards de cadastro e multimídia
+   ---------------------------------------------------------------------- */
+
+.cadastro-container,
+.multimidia-card {
+    width: 100%;
+    background: var(--branco);
+
+    border: 1px solid var(--borda-clara);
+    border-left: 6px solid var(--verde-500);
+    border-radius: 20px;
+
+    box-shadow: var(--sombra-card);
+}
+
+
+/* -----------------------------------------------------------------------------------
+   PÁGINA DE CADASTRO DE USUÁRIO
+   --------------------------------------------------------------------------------------- */
+
+
+/* ---------- Caixa principal do cadastro ----------- */
+
+.pagina-cadastro {
+    margin: 0;
+    padding: 40px 20px;
+    background: var(--degrade-fundo);
+}
+
+.cadastro-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px;
+}
+
+
+/* Cabeçalho do formulário */
+
+.cadastro-cabecalho {
+    margin: 0 0 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid var(--borda-clara);
+}
+
+.cadastro-cabecalho h2 {
+    font-size: 32px;
+    margin: 0 0 10px;
+}
+
+.cadastro-cabecalho p {
+    color: #666666;
+    font-size: 16px;
+    text-indent: 0;
+    padding: 0;
+    margin: 0;
+}
+
+
+/* ------------ Grupos de informações -------------- */
+
+/* O fieldset separa as informações do formulário,
+   como dados pessoais e dados acadêmicos. */
+
+.cadastro-grupo {
+    width: 100%;
+    min-width: 0;
+    margin: 0 0 30px;
+    padding: 25px;
+
+    border: 1px solid var(--borda-clara);
+    border-radius: 12px;
+    background: #fcfdfb;
+}
+
+.cadastro-grupo legend {
+    color: var(--verde-900);
+    font-size: 22px;
+    font-weight: 700;
+    margin: 0;
+    padding: 0 12px;
+}
+
+.cadastro-grupo h4 {
+    font-size: 18px;
+    margin: 25px 0 12px;
+}
+
+
+/* ------------- Campos do formulário ------------ */
+
+.cadastro-campo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 0 0 20px;
+}
+
+.cadastro-campo label {
+    color: var(--verde-900);
+    font-size: 16px;
+    font-weight: 700;
+    margin: 0;
+}
+
+/* Divide os campos e turnos em duas colunas */
+.cadastro-colunas,
+.cadastro-turnos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin: 0;
+}
+
+.cadastro-colunas {
+    gap: 20px;
+}
+
+.cadastro-turnos {
+    gap: 12px;
+}
+
+
+/* Campos de texto, email, senha e textarea */
+
+.formulario-cadastro input[type="text"],
+.formulario-cadastro input[type="email"],
+.formulario-cadastro input[type="password"],
+.formulario-cadastro textarea {
+    width: 100%;
+    margin: 0;
+    padding: 12px 15px;
+
+    font-size: 16px;
+    text-align: left;
+    color: var(--cinza-escuro);
+    background: var(--branco);
+
+    border: 1.5px solid var(--borda-campo);
+    border-radius: 8px;
+
+    transition: border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+/* Destaca o campo quando ele é selecionado */
+.formulario-cadastro input[type="text"]:focus,
+.formulario-cadastro input[type="email"]:focus,
+.formulario-cadastro input[type="password"]:focus,
+.formulario-cadastro textarea:focus {
+    outline: none;
+    border-color: var(--verde-500);
+    box-shadow: 0 0 0 4px rgba(72, 126, 41, 0.15);
+}
+
+.formulario-cadastro input::placeholder,
+.formulario-cadastro textarea::placeholder {
+    color: #888888;
+}
+
+.formulario-cadastro textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+
+/* -------------- Opções de cursos e turnos -------------- */
+
+.cadastro-opcoes {
+    display: grid;
+    gap: 10px;
+    margin: 0;
+}
+
+.cadastro-opcao {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    margin: 0;
+    padding: 12px 15px;
+
+    font-size: 16px;
+    text-align: left;
+
+    background: var(--fundo-claro);
+    border: 1px solid var(--borda-clara);
+    border-radius: 8px;
+
+    cursor: pointer;
+    transition: background 0.3s ease,
+                border-color 0.3s ease;
+}
+
+/* Radio e checkbox */
+.formulario-cadastro input[type="radio"],
+.formulario-cadastro input[type="checkbox"] {
+    accent-color: var(--verde-500);
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    margin: 0;
+    cursor: pointer;
+}
+
+
+/* ------------ Tabela de semestres ------------ */
+
+/* Essa tabela tem uma formatação diferente das demais
+   tabelas do site, por isso foi utilizada uma classe. */
+
+.pagina-cadastro .tabelacadastro {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 10px;
+    table-layout: fixed;
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+
+.pagina-cadastro .tabelacadastro td {
+    background: var(--fundo-claro);
+    border: 1px solid var(--borda-clara);
+    border-radius: 8px;
+    padding: 0;
+    transition: 0.3s ease;
+}
+
+/* Permite selecionar o semestre clicando na célula */
+.pagina-cadastro .tabelacadastro label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Efeito do mouse nas opções e nos semestres */
+.cadastro-opcao:hover,
+.pagina-cadastro .tabelacadastro td:hover {
+    background: var(--fundo-verde);
+    border-color: var(--verde-500);
+}
+
+/* O has verifica se existe um input selecionado */
+.cadastro-opcao:has(input:checked),
+.pagina-cadastro .tabelacadastro td:has(input:checked) {
+    background: var(--fundo-selecionado);
+    border-color: var(--verde-500);
+}
+
+
+/* --------------- Botões do cadastro ---------------- */
+
+.cadastro-botoes {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 25px 0 0;
+}
+
+.cadastro-enviar,
+.cadastro-limpar {
+    min-width: 180px;
+    padding: 12px 25px;
+    margin: 0;
+
+    font-size: 16px;
+    font-weight: 700;
+    text-align: center;
+
+    border: 2px solid var(--verde-500);
+    border-radius: 999px;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.cadastro-enviar {
+    background: var(--degrade-verde);
+    color: var(--branco);
+}
+
+.cadastro-limpar {
+    background: var(--branco);
+    color: var(--verde-900);
+}
+
+.cadastro-enviar:hover,
+.cadastro-limpar:hover {
+    transform: translateY(-3px);
+}
+
+.cadastro-enviar:hover {
+    background: var(--verde-900);
+    box-shadow: 0 5px 15px rgba(21, 46, 7, 0.2);
+}
+
+.cadastro-limpar:hover {
+    background: var(--fundo-verde);
+}
+
+/* Destaque para quem navega utilizando o teclado */
+.formulario-cadastro :focus-visible {
+    outline: 2px solid var(--verde-500);
+    outline-offset: 3px;
+}
+
+
+/* ------------- Responsividade do cadastro ------------- */
+
+@media (max-width: 700px) {
+
+    .pagina-cadastro {
+        padding: 20px 10px;
+    }
+
+    .cadastro-container {
+        padding: 20px;
+    }
+
+    .cadastro-grupo {
+        padding: 15px;
+    }
+
+    .cadastro-colunas,
+    .cadastro-turnos {
+        grid-template-columns: 1fr;
+    }
+
+    .cadastro-cabecalho h2 {
+        font-size: 26px;
+    }
+
+    .cadastro-botoes {
+        flex-direction: column;
+    }
+
+    .cadastro-enviar,
+    .cadastro-limpar {
+        width: 100%;
+    }
+
+    .pagina-cadastro .tabelacadastro label {
+        font-size: 13px;
+        padding: 10px 5px;
+    }
+}
+
+/* Reduz os movimentos caso seja a preferência do usuário */
+@media (prefers-reduced-motion: reduce) {
+
+    .formulario-cadastro * {
+        transition: none;
+    }
+
+    .cadastro-enviar:hover,
+    .cadastro-limpar:hover {
+        transform: none;
+    }
+}
+
+
+/* ----------------------------------------------------------------------------------------
+   PÁGINA MULTIMÍDIA
+   ------------------------------------------------------------------------------------ */
+
+
+/* Organização da página */
+
+.pagina-multimidia {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin: 0;
+    padding: 40px 8%;
+    background: var(--degrade-fundo);
+}
+
+.multimidia-card {
+    margin: 0;
+    padding: 30px;
+}
+
+.multimidia-card h2 {
+    margin: 0 0 20px;
+}
+
+.multimidia-card p {
+    padding: 0;
+    margin: 0 0 15px;
+}
+
+
+/* --------------- Vídeo de apresentação -------------- */
+
+.multimidia-video {
+    display: flex;
+    justify-content: center;
+    margin: 25px 0;
+}
+
+/* Algumas propriedades são iguais para o vídeo e a imagem */
+.multimidia-video video,
+.podcast-imagem {
+    display: block;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.multimidia-video video {
+    width: 100%;
+    max-width: 1200px;
+    background: var(--preto);
+}
+
+
+/* ------------ Podcast da instituição ------------- */
+
+/* Deixa a imagem do podcast ao lado dos créditos */
+.podcast-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    margin: 20px 0;
+}
+
+.podcast-imagem {
+    width: 40%;
+    max-width: 480px;
+    margin: 0;
+}
+
+.podcast-informacoes {
+    flex: 1;
+    min-width: 0;
+    margin: 0;
+}
+
+.podcast-informacoes audio {
+    display: block;
+    width: 100%;
+    margin: 0 0 20px;
+}
+
+
+/* Créditos do podcast */
+
+.creditospod {
+    background: var(--fundo-claro);
+    padding: 20px;
+    margin: 0;
+    border: 1px solid var(--borda-clara);
+    border-radius: 10px;
+}
+
+.creditospod h4 {
+    margin: 0 0 10px;
+}
+
+.creditospod ul {
+    padding-left: 20px;
+    margin: 0;
+}
+
+.creditospod li {
+    font-size: 15px;
+    text-align: left;
+    margin: 8px 0;
+}
+
+
+/* Descrição do episódio */
+
+.podcast-descricao {
+    margin: 30px 0 0;
+    padding-top: 15px;
+    border-top: 2px solid var(--borda-clara);
+}
+
+
+/* -------------- Links externos ---------------- */
+
+.multimidia-links {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    margin: 20px 0 0;
+}
+
+.multimidia-botao {
+    display: inline-block;
+    background: var(--degrade-verde);
+    color: var(--branco);
+
+    border: 2px solid var(--verde-500);
+    border-radius: 999px;
+
+    padding: 10px 22px;
+    margin: 0;
+
+    font-size: 16px;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+
+    transition: 0.3s ease;
+}
+
+.multimidia-botao:hover {
+    background: var(--branco);
+    color: var(--verde-900);
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(21, 46, 7, 0.15);
+}
+
+
+/* Responsividade da página multimídia */
+
+@media (max-width: 800px) {
+
+    .pagina-multimidia {
+        padding: 20px 15px;
+    }
+
+    .multimidia-card {
+        padding: 20px;
+    }
+
+    .podcast-container {
+        flex-direction: column;
+    }
+
+    .podcast-imagem {
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .podcast-informacoes {
+        width: 100%;
+    }
+
+    .multimidia-links {
+        justify-content: center;
+    }
+}
+
+
+/* -----------------------------------------------------------------------------------
+   PÁGINA DE PROFESSORES
+   ---------------------------------------------------------------------------------------- */
+
+.pagina-professores {
+    width: 100%;
+    margin: 0;
+    padding: 40px 8%;
+    background: var(--degrade-fundo);
+}
+
+.pagina-professores h2 {
+    margin: 0 0 30px;
+}
+
+
+/* ------------ Organização dos professores -------------- */
+
+/* O grid divide a lista em três colunas de mesmo tamanho */
+
+.lista-professores {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 20px;
+
+    width: 100%;
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+}
+
+
+/* Cada li representa o card de um professor */
+
+.lista-professores li {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+
+    width: 100%;
+    min-height: 110px;
+    margin: 0;
+    padding: 20px;
+
+    background: var(--branco);
+    border: 1px solid var(--borda-clara);
+    border-left: 6px solid var(--verde-500);
+    border-radius: 12px;
+
+    box-shadow: 0 4px 15px rgba(21, 46, 7, 0.08);
+
+    color: var(--cinza-escuro);
+    font-size: 15px;
+    text-align: left;
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                background-color 0.3s ease,
+                border-color 0.3s ease;
+}
+
+/* Efeito ao passar o mouse no card */
+
+.lista-professores li:hover {
+    transform: translateY(-4px);
+    background: var(--fundo-claro);
+    border-left-color: var(--verde-900);
+    box-shadow: 0 8px 20px rgba(21, 46, 7, 0.15);
+}
+
+
+/* ------------ Nome e link do Lattes ------------ */
+
+.lista-professores li a {
+    margin: 0;
+    color: var(--verde-700);
+    font-size: 17px;
+    font-weight: 700;
+    text-align: left;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+    transition: color 0.3s ease;
+}
+
+.lista-professores li a:hover {
+    color: var(--verde-400);
+    text-decoration: underline;
+}
+
+
+/* -------- Responsividade dos cards ----------- */
+
+/* Duas colunas em telas menores */
+@media (max-width: 1000px) {
+
+    .lista-professores {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Uma coluna em celulares */
+@media (max-width: 600px) {
+
+    .pagina-professores {
+        padding: 20px 15px;
+    }
+
+    .lista-professores {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .lista-professores li {
+        min-height: 90px;
+        padding: 15px;
+    }
+}
+
+/* -------- Barra de pesquisa dos professores ---------- */
+
+#pesquisa-professor {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    margin: 0 0 30px;
+    padding: 12px 15px;
+
+    background: var(--branco);
+    border: 1.5px solid var(--borda-campo);
+    border-left: 6px solid var(--verde-500);
+    border-radius: 8px;
+
+    font-size: 16px;
+    text-align: left;
+    transition: 0.3s ease;
+}
+
+#pesquisa-professor:focus {
+    outline: none;
+    border-color: var(--verde-500);
+    box-shadow: 0 0 0 4px rgba(72, 126, 41, 0.15);
+}
+
+/* ------- Destaque das linhas da tabela ------ */
+
+#t1 tr {
+    transition: background-color 0.2s ease;
+}
+
+
+/* -------- Controle do tamanho da fonte --------- */
+
+.controle-fonte {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 15px 5%;
+    background: var(--fundo-claro);
+    margin: 0;
+}
+
+.controle-fonte span {
+    font-size: 15px;
+    font-weight: bold;
+    color: var(--verde-900);
+    margin: 0;
+}
+
+.controle-fonte button {
+    width: 40px;
+    height: 35px;
+    padding: 0;
+    margin: 0;
+
+    background: var(--degrade-verde);
+    color: var(--branco);
+    border: 1px solid var(--verde-500);
+    border-radius: 8px;
+
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.controle-fonte button:hover {
+    background: var(--branco);
+    color: var(--verde-900);
+}
+
+
+/* ----- Barra de progresso da página ------- */
+
+#barra-progresso {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 0%;
+    height: 5px;
+
+    background: linear-gradient(
+        90deg,
+        #487e29,
+        #85d34f
+    );
+
+    z-index: 9999;
+    margin: 0;
+    transition: width 0.1s linear;
+}
